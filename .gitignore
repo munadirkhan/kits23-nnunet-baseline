@@ -1,0 +1,25 @@
+# Never commit image data, predictions or weights
+*.nii
+*.nii.gz
+*.npz
+*.npy
+*.pkl
+*.b2nd
+*.pth
+*.pt
+*.ckpt
+nnunet/
+kits23/
+raw/
+preprocessed/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini

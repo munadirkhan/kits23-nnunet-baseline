@@ -1,0 +1,8 @@
+# PyTorch first, matched to your CUDA version (see https://pytorch.org).
+# This run used torch 2.11.0+cu128 on an RTX 5060 Laptop GPU.
+nnunetv2==2.8.1
+nibabel
+SimpleITK
+scipy
+numpy
+matplotlib
