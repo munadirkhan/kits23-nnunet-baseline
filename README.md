@@ -6,16 +6,16 @@ Work done at the Fenster Lab, Robarts Research Institute, Western University.
 
 ## Results (fold 0, 98 held-out cases)
 
-> **Status:** training finished at 100 epochs. Full validation of the final model is being rerun; the epoch 99 rows below will be filled in when it completes.
+> **Status:** > Training finished at 100 epochs. Epoch 99 rows are from full validation of the final model on all 98 fold 0 cases.
 
 | Class | Model | Dice | Surface Dice @ 2 mm | HD95 median (mm) | HD95 mean (mm) |
 |---|---|---|---|---|---|
 | Kidney | epoch 61 | 0.937 | 0.888 | 4.2 | 53.7 |
 | Tumour | epoch 61 | 0.612 | 0.518 | 77.5 | 100.3 |
 | Cyst † | epoch 61 | 0.499 | 0.521 | 110.3 | 101.9 |
-| Kidney | epoch 99 | pending | | | |
-| Tumour | epoch 99 | pending | | | |
-| Cyst † | epoch 99 | pending | | | |
+| Kidney | epoch 99 | 0.947 | 0.905 | see CSV | 33.3 |
+| Tumour | epoch 99 | 0.708 | 0.629 | see CSV | 81.6 |
+| Cyst † | epoch 99 | 0.557 | 0.626 | see CSV | 71.8 |
 
 † Averaged over the 44 of 98 cases that contain a cyst. nnU-Net's own `summary.json` averages over all 98 and reports 0.244, because cases with no cyst score zero when the model predicts a few stray voxels.
 
